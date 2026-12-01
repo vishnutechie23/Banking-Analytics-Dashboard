@@ -1,0 +1,13 @@
+Dashboard BG     #263B56
+Chart BG         #101D32
+KPI Card BG      #1D304B
+White            #FFFFFF
+Light Blue Grey  #A9C7D9
+Cyan             #22D3EE
+Gold             #E9B44C
+Chart Border     #35506F
+Soft Blue        #45627F
+Success          #22D3EE
+Failed           #E76F51
+Pending          #E9B44C
+Reversed         #A78BCE

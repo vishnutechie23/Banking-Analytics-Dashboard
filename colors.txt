@@ -11,3 +11,12 @@ Success          #22D3EE
 Failed           #E76F51
 Pending          #E9B44C
 Reversed         #A78BCE
+
+
+- Dashboard Background: #263B56 (Navy Blue)
+- KPI Card Background: #1D304B (Dark Navy)
+- Chart Background: #101D32 (Deep Navy)
+- KPI Value: #E9B44C (Gold)
+- Text: #FFFFFF (White)
+- Secondary Text: #A9C7D9 (Light Blue Grey)
+- Border: #35506F
